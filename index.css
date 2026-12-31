@@ -5,7 +5,7 @@
 
 body{
     background-color: rgb(244, 245, 255);
-    cursor: context-menu;
+    /* cursor: context-menu; */
 }
 
 /* .headbar1{
@@ -834,7 +834,7 @@ body{
 
 }
 
-.only-only-skills_Imam li{
+.only-skills_Imam li{
 
     padding: 20px;
     list-style: none;
@@ -854,9 +854,10 @@ body{
 
 .experience {
     padding-top: 50px;
-    height: 800px;
+    /* height: 800px; */
+    /* height: auto; */
     transition: height 0.6s ease;
-    text-align: center;
+    /* text-align: center; */
     padding-left: 30px;
     padding-right: 30px;
 }
@@ -891,29 +892,40 @@ body{
     animation: gradient-slide 5s linear infinite;
 }
 
+.experience {
+    padding: 60px 5%;
+    height: auto;
+    text-align: center;
+}
+
 .job-experience {
-    display: flex;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
+    max-width: 1250px;
+    margin: 70px auto 0;
     align-items: stretch;
-    gap: 20px;
-    margin-top: 100px;
 }
 
 .job-experience > div {
-    border: 5px solid rgba(62, 94, 201, 0.377);
-    border-radius: 30px;
-    padding: 10px;
-    margin: 20px auto 0;
-    max-width: 53%;
-    min-width: 400px;
+    background-color: #dce4ffa6;
+    border: 4px solid rgba(62, 94, 201, 0.45);
+    border-radius: 25px;
+    padding: 35px 25px;
     width: 100%;
-    line-height: 40px;
+    box-sizing: border-box;
+    box-shadow: 0 12px 28px rgba(24, 31, 136, 0.12); 
+    line-height: 1.6;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 21px;
-    font-weight: 200;
+    font-size: 19px;
+    font-weight: 400;
     opacity: 0;
     transform: translateY(60px);
-    transition: opacity 0.6s ease, transform 0.6s ease;
+    transition: opacity 0.6s ease, 
+                transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), 
+                box-shadow 0.35s ease, 
+                background-color 0.35s ease,
+                border-color 0.35s ease;
 }
 
 .job-experience > div.show-job {
@@ -921,22 +933,44 @@ body{
     transform: translateY(0);
 }
 
+
+.job-experience > div:hover {
+    transform: translateY(-10px) scale(1.02) rotate(0.8deg);
+    background-color: #f4f7ff;
+    border-color: #7c8cff;
+    box-shadow: 0 18px 35px rgba(101, 117, 255, 0.25), 
+                0 6px 0 rgba(101, 117, 255, 0.35); 
+    /* transition: all 1s; */
+    /* transition: background-color 0.5s ease, transform 0.5s ease; */
+}
+
 .job-experience h3 {
-    font-weight: 400;
-    font-size: 32px;
-    margin: 35px 0 20px 0;
+    font-weight: 600;
+    font-size: 25px;
+    color: #181f88;
+    margin: 0 0 15px 0;
+    transition: color 0.3s ease;
+}
+
+.job-experience > div:hover h3 {
+    color: #4a5cff;
 }
 
 .job-experience p {
-    font-size: 23px;
-    font-weight: 330;
+    font-size: 19px;
+    font-weight: 500;
+    color: #444;
     margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid rgba(62, 94, 201, 0.2);
 }
 
 .job-experience ul {
     list-style: none;
-    padding: 10px;
+    padding: 0;
+    text-align: left;
 }
+
 
 .TheEnd{
     height: 300px;
@@ -984,3 +1018,353 @@ body{
   transition: all 1s;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        height: auto;
+        padding-top: 120px;
+    }
+    .img, .textare_act, .text_whoami, .text_other-p1 {
+        position: static;
+        margin: 20px auto;
+        width: 90%;
+    }
+    .img {
+        width: 250px;
+        height: 250px;
+    }
+    .imamimg {
+        margin: 0;
+        height: 100%;
+    }
+}
+
+
+
+
+
+
+/* =========================================================
+   MOBILE & TABLET RESPONSIVE STYLES (ONLY MEDIA QUERIES)
+   ========================================================= */
+
+/* --- ট্যাবলেট এবং ছোট ল্যাপটপ স্ক্রিনের জন্য (Max 1024px) --- */
+@media (max-width: 1024px) {
+    .headbar2 {
+        min-width: unset !important;
+        width: 96%;
+        height: auto !important;
+        margin: 0 auto !important;
+    }
+
+    .headbarbtn {
+        margin-left: 0 !important;
+        float: none !important;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .headbarprofile-aimg {
+        float: none !important;
+        margin-top: 0 !important;
+    }
+
+    .home {
+        flex-direction: column !important;
+        height: auto !important;
+        padding: 130px 20px 60px !important;
+        align-items: center !important;
+    }
+
+    .home_text_home {
+        position: static !important;
+        transform: none !important;
+        margin: 0 auto 30px !important;
+        width: 90% !important;
+        max-width: 500px;
+    }
+
+    .img {
+        position: static !important;
+        margin: 20px auto !important;
+        width: 300px !important;
+        height: 300px !important;
+    }
+
+    .imamimg {
+        margin: 0 !important;
+        height: 100% !important;
+        width: 100% !important;
+        object-fit: cover;
+    }
+
+    .text {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+    }
+
+    .textare_act,
+    .text_whoami,
+    .text_other-p1 {
+        position: static !important;
+        margin: 15px auto !important;
+        width: 90% !important;
+        max-width: 700px !important;
+        min-width: unset !important;
+        text-align: center !important;
+    }
+
+    .textarea_typing {
+        justify-content: center;
+        border-left: none !important;
+        border-bottom: 4px solid rgb(82, 93, 255);
+        display: inline-block;
+    }
+
+    .text_other-p1 {
+        border-right: none !important;
+        padding-right: 0 !important;
+    }
+
+    /* About & Academic Section Override */
+    .about {
+        height: auto !important;
+        padding: 40px 15px !important;
+    }
+
+    .about_text_home {
+        position: static !important;
+        transform: none !important;
+        margin: 30px auto !important;
+        width: 95% !important;
+    }
+
+    .about-academic_info {
+        height: auto !important;
+        margin-top: 40px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    /* HTML-এ থাকা ইনলাইন স্টাইল ওভাররাইড করার জন্য */
+    .about-academic_info h1,
+    .about-academic_info h2,
+    .about-academic_info h3 {
+        margin-left: 0 !important;
+        margin-top: 10px !important;
+        margin-bottom: 10px !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    .about-academic_info img {
+        margin: 0 auto 15px !important;
+        float: none !important;
+        display: block !important;
+    }
+
+    .vars_emam, .coll_emam, .sch_emam {
+        height: auto !important;
+        margin-top: 30px !important;
+        width: 95% !important;
+        text-align: center !important;
+    }
+
+    .ul_vars, .ul_coll, .ul_sch {
+        position: static !important;
+        margin: 15px auto 30px !important;
+        width: 100% !important;
+        height: auto !important;
+        padding: 20px !important;
+        text-align: left !important;
+    }
+
+    .ul_vars > ul > li,
+    .ul_coll > ul > li,
+    .ul_sch > ul > li {
+        width: 100% !important;
+    }
+
+    /* ফিক্সড লাইনগুলো ছোট স্ক্রিনে লুকিয়ে ফেলা হচ্ছে যাতে ওভারল্যাপ না করে */
+    .about-academic_info_line,
+    .about-academic_info_line2,
+    .about-academic_info_line3,
+    .spanuptodown,
+    .spanuptodown2,
+    .spanuptodown3,
+    .spancircledown {
+        display: none !important;
+    }
+
+    /* Profession & Skills */
+    .profession, .skills_sec {
+        height: auto !important;
+        padding: 40px 20px !important;
+    }
+
+    .profession > h2,
+    .profession > h3,
+    .profession-summary,
+    .profession-skills,
+    .skills_sec > h2,
+    .only-skills_Imam {
+        width: 95% !important;
+        min-width: unset !important;
+        max-width: 100% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* Experience Cards */
+    .experience {
+        height: auto !important;
+        padding: 40px 20px !important;
+    }
+
+    .experience > h2 {
+        width: 90% !important;
+    }
+
+    .job-experience {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 25px !important;
+        margin-top: 40px !important;
+    }
+
+    .job-experience > div {
+        max-width: 100% !important;
+        min-width: unset !important;
+        width: 100% !important;
+    }
+}
+
+/* --- মোবাইল ফোনের জন্য (Max 600px) --- */
+@media (max-width: 600px) {
+    .headbar1 {
+        height: auto !important;
+        padding: 8px 10px !important;
+    }
+
+    .headbarbtn {
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+
+    .headbarprofile-a {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .headbarprofile-a a {
+        font-size: 15px !important;
+        margin-right: 4px !important;
+        padding: 4px 6px !important;
+    }
+
+    .headbarspan {
+        display: none !important;
+    }
+
+    .headbarbtnimg1 img { height: 32px !important; width: auto !important; margin-right: 0 !important; }
+    .headbarbtnimg2 img { height: 38px !important; width: auto !important; margin-top: 0 !important; }
+    .headbarbtnimg3 img { height: 28px !important; width: auto !important; margin-top: 0 !important; }
+
+    .home {
+        padding-top: 165px !important; /* মোবাইলে নেভবার দুই লাইনে হলে লেখা যেন ঢেকে না যায় */
+    }
+
+    .home_text_home {
+        font-size: 24px !important;
+    }
+
+    .img {
+        width: 220px !important;
+        height: 220px !important;
+    }
+
+    .textare_act {
+        font-size: 24px !important;
+    }
+
+    .text_whoami {
+        font-size: 18px !important;
+    }
+
+    .text_other-p1 {
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+    }
+
+    .abouth1 {
+        font-size: 22px !important;
+        width: 95% !important;
+    }
+
+    .about_text_home {
+        flex-direction: column !important;
+        padding: 15px !important;
+        gap: 10px !important;
+    }
+
+    .about_text_home .p1 {
+        font-size: 16px !important;
+        border-right: none !important;
+        padding-right: 0 !important;
+    }
+
+    .profession > h2,
+    .skills_sec > h2,
+    .experience > h2 {
+        font-size: 26px !important;
+    }
+
+    .profession > h3 {
+        font-size: 20px !important;
+    }
+
+    .profession-summary,
+    .profession-skills li,
+    .only-skills_Imam {
+        font-size: 16px !important;
+    }
+
+    .job-experience h3 {
+        font-size: 22px !important;
+        line-height: 1.3 !important;
+    }
+
+    .job-experience p {
+        font-size: 17px !important;
+    }
+
+    .job-experience > div {
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+        padding: 20px 15px !important;
+    }
+
+    .TheEnd {
+        height: auto !important;
+        padding: 50px 20px !important;
+        text-align: center;
+    }
+}
